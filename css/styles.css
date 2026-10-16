@@ -325,38 +325,72 @@ body {
    VERSIÓN MÓVIL (Pantallas menores a 768px)
    ========================================== */
 @media (max-width: 768px) {
-    
-    /* 1. Apilar los elementos en vertical */
-    /* Si usaste display: flex o grid para los servicios o el personal médico, 
-       esto hace que se pongan uno debajo del otro en lugar de uno al lado del otro */
-    .contenedor-servicios, 
-    .contenedor-doctores,
-    .contacto-info {
-        display: flex;
+
+    /* --- CABECERA Y NAVEGACIÓN --- */
+    /* La cabecera se estaba cortando. Hacemos que se apile verticalmente */
+    header {
         flex-direction: column;
-        width: 100%;
-        padding: 15px;
-    }
-
-    /* 2. Ajustar el menú de navegación */
-    /* Centra los enlaces y les da espacio para que se puedan tocar bien con el dedo */
-    header nav {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 15px;
-        margin-top: 15px;
-    }
-
-    /* 3. Evitar que las fotos o mapas se salgan de la pantalla */
-    img, iframe {
-        max-width: 100%;
-        height: auto;
-    }
-
-    /* 4. Reducir los títulos gigantes */
-    h1 {
-        font-size: 2rem;
         text-align: center;
+        padding: 1rem;
+    }
+
+    /* El logo y el menú estaban desalineados */
+    .logo {
+        margin-bottom: 1rem;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* --- TARJETAS (Tratamientos y Equipo) --- */
+    /* Las tarjetas se desbordan horizontalmente. Las obligamos a ocupar el 100% del ancho */
+    .tratamientos-grid, /* Cambia esto por la clase que agrupe tus tratamientos */
+    .equipo-grid /* Cambia esto por la clase que agrupe a tu equipo */ {
+        grid-template-columns: 1fr; /* Una sola columna en móvil */
+        gap: 20px;
+        padding: 0 15px; /* Margen a los lados para que no toque el borde */
+    }
+
+    .tratamiento-card, /* Cambia esto por la clase individual de la tarjeta */
+    .equipo-card /* Cambia esto por la clase individual de la tarjeta */ {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    /* --- TEXTOS Y BOTONES --- */
+    /* El texto de la sección hero (la principal) era demasiado grande */
+    .hero-content h1 {
+        font-size: 2rem; 
+        word-wrap: break-word; /* Evita que palabras largas rompan el diseño */
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    /* Los botones estaban uno al lado del otro y se cortaban */
+    .hero-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn-primary, .btn-secondary {
+        width: 100%;
+        box-sizing: border-box; 
+    }
+
+    /* --- FORMULARIOS (Contacto/Cita) --- */
+    /* El formulario se salía de la pantalla */
+    .formulario-cita { 
+        width: 90%;
+        margin: 0 auto;
+        padding: 20px;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        box-sizing: border-box;
     }
 }
