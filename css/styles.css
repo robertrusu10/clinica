@@ -1,0 +1,362 @@
+/* ESTILOS GENERALES Y RESETEO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+.contenedor {
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* CABECERA Y NAVEGACIÓN */
+.header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    transition: box-shadow 0.3s ease; /* Animación para el JS */
+}
+
+.contenedor-header {
+    width: 90%;
+    margin: 0 auto;
+    padding: 15px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-size: 22px;
+    font-weight: 800;
+    color: #0f172a;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+
+.logo span {
+    color: #0ea5e9;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.nav ul li {
+    margin-left: 25px;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: #475569;
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.nav ul li a:hover {
+    color: #0ea5e9;
+}
+
+.nav .btn-nav {
+    background-color: #0ea5e9;
+    color: #ffffff !important;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+/* SECCIÓN HERO */
+.hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #ffffff;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero-content {
+    width: 70%;
+    margin: 0 auto;
+}
+
+.badge {
+    background-color: rgba(14, 165, 233, 0.15);
+    color: #38bdf8;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 20px 0px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+.btn-primario {
+    background-color: #0ea5e9;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    display: inline-block;
+    margin-right: 10px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-primario:hover {
+    background-color: #0284c7;
+}
+
+.btn-secundario {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #475569;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.btn-secundario:hover {
+    border-color: #94a3b8;
+}
+
+/* TARJETAS DE SERVICIOS (Inicio) */
+.servicios {
+    padding: 80px 0px;
+}
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo-seccion h2 {
+    font-size: 32px;
+    color: #0f172a;
+}
+
+.titulo-seccion p {
+    color: #64748b;
+}
+
+.grid-servicios {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.tarjeta-servicio {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 30px;
+    border-radius: 8px;
+    width: 32%;
+    position: relative;
+}
+
+.tarjeta-servicio.destacado {
+    border: 2px solid #0ea5e9;
+}
+
+.icono {
+    font-size: 20px;
+    font-weight: 800;
+    color: #0ea5e9;
+    margin-bottom: 15px;
+}
+
+.tarjeta-servicio h3 {
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.tarjeta-servicio p {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.precio {
+    font-weight: 700;
+    color: #0ea5e9;
+    font-size: 15px;
+}
+
+/* SECCIÓN NOSOTROS */
+.nosotros {
+    background-color: #ffffff;
+    padding: 60px 0px;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.bloque-info {
+    width: 70%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.bloque-info h2 {
+    margin-bottom: 15px;
+    color: #0f172a;
+}
+
+.lista-ventajas {
+    list-style: none;
+    margin-top: 25px;
+    text-align: left;
+    display: inline-block;
+}
+
+.lista-ventajas li {
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #334155;
+}
+
+/* FORMULARIO DE CONTACTO */
+.contacto {
+    padding: 80px 0px;
+}
+
+.caja-contacto {
+    background-color: #ffffff;
+    width: 50%;
+    margin: 0 auto;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+}
+
+.caja-contacto h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.caja-contacto p {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.grupo-input {
+    margin-bottom: 20px;
+}
+
+.grupo-input label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #334155;
+}
+
+.grupo-input input, .grupo-input select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+.grupo-input input:focus, .grupo-input select:focus {
+    border-color: #0ea5e9;
+}
+
+.btn-bloque {
+    width: 100%;
+    background-color: #0ea5e9;
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #0f172a;
+    color: #64748b;
+    text-align: center;
+    padding: 25px 0px;
+    font-size: 14px;
+}
+
+.footer strong {
+    color: #0ea5e9;
+}
+
+/* ==========================================
+   VERSIÓN MÓVIL (Pantallas menores a 768px)
+   ========================================== */
+@media (max-width: 768px) {
+    
+    /* 1. Apilar los elementos en vertical */
+    /* Si usaste display: flex o grid para los servicios o el personal médico, 
+       esto hace que se pongan uno debajo del otro en lugar de uno al lado del otro */
+    .contenedor-servicios, 
+    .contenedor-doctores,
+    .contacto-info {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 15px;
+    }
+
+    /* 2. Ajustar el menú de navegación */
+    /* Centra los enlaces y les da espacio para que se puedan tocar bien con el dedo */
+    header nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    /* 3. Evitar que las fotos o mapas se salgan de la pantalla */
+    img, iframe {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* 4. Reducir los títulos gigantes */
+    h1 {
+        font-size: 2rem;
+        text-align: center;
+    }
+}

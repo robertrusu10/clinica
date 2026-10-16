@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica | Code by Rusu</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- CABECERA Y NAVEGACIÓN -->
+    <header class="header">
+        <div class="contenedor-header">
+            <div class="logo">
+                <a href="index.html">Clínica <span>| Code by Rusu</span></a>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html" style="color: #0ea5e9;">Inicio</a></li>
+                    <li><a href="servicios.html">Tratamientos</a></li>
+                    <li><a href="equipo.html">Equipo</a></li>
+                    <li><a href="index.html#contacto" class="btn-nav">Reservar Cita</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECCIÓN HERO -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <span class="badge">Ejemplo de Web para Clínicas y Salud</span>
+            <h1>Recupera tu movilidad y vive sin dolor</h1>
+            <p>Especialistas en fisioterapia deportiva, osteopatía y rehabilitación avanzada con atención 100% personalizada.</p>
+            <div class="hero-botones">
+                <a href="#contacto" class="btn-primario">Pedir Cita Ahora</a>
+                <a href="servicios.html" class="btn-secundario">Ver Tratamientos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE SERVICIOS RESUMIDA -->
+    <section id="servicios" class="servicios">
+        <div class="contenedor">
+            <div class="titulo-seccion">
+                <h2>Nuestras Especialidades</h2>
+                <p>Soluciones efectivas adaptadas a las necesidades de cada paciente</p>
+            </div>
+
+            <div class="grid-servicios">
+                <div class="tarjeta-servicio">
+                    <div class="icono">01</div>
+                    <h3>Fisioterapia Deportiva</h3>
+                    <p>Tratamiento y prevención de lesiones musculares y articulares para deportistas.</p>
+                    <span class="precio">Desde 45€ / sesión</span>
+                </div>
+
+                <div class="tarjeta-servicio destacado">
+                    <div class="icono">02</div>
+                    <h3>Osteopatía Estructural</h3>
+                    <p>Reequilibrio del sistema musculoesquelético para aliviar dolores crónicos.</p>
+                    <span class="precio">Desde 50€ / sesión</span>
+                </div>
+
+                <div class="tarjeta-servicio">
+                    <div class="icono">03</div>
+                    <h3>Rehabilitación</h3>
+                    <p>Recuperación funcional guiada tras intervenciones quirúrgicas y traumatismos.</p>
+                    <span class="precio">Desde 40€ / sesión</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN POR QUÉ ELEGIRNOS -->
+    <section id="nosotros" class="nosotros">
+        <div class="contenedor">
+            <div class="bloque-info">
+                <h2>Salud y rendimiento garantizado</h2>
+                <p>Analizamos el origen de cada dolencia para ofrecer un plan de recuperación rápido, efectivo y duradero.</p>
+                <ul class="lista-ventajas">
+                    <li>✓ Diagnóstico inicial detallado en la primera consulta</li>
+                    <li>✓ Fisioterapeutas colegiados con amplia experiencia</li>
+                    <li>✓ Instalaciones equipadas con tecnología de vanguardia</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE CONTACTO / RESERVA -->
+    <section id="contacto" class="contacto">
+        <div class="contenedor">
+            <div class="caja-contacto">
+                <h2>Solicita tu primera consulta</h2>
+                <p>Déjanos tus datos y te llamaremos en menos de 2 horas para confirmar tu cita.</p>
+                
+                <form class="formulario">
+                    <div class="grupo-input">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" placeholder="Ej. Carlos Gómez" required>
+                    </div>
+                    <div class="grupo-input">
+                        <label for="telefono">Teléfono de contacto</label>
+                        <input type="tel" id="telefono" placeholder="Ej. 612 345 678" required>
+                    </div>
+                    <div class="grupo-input">
+                        <label for="servicio">Especialidad</label>
+                        <select id="servicio">
+                            <option value="deportiva">Fisioterapia Deportiva</option>
+                            <option value="osteopatia">Osteopatía</option>
+                            <option value="rehabilitacion">Rehabilitación</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-bloque">Enviar Solicitud</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <div class="contenedor">
+            <p>&copy; 2026 <strong>Code by Rusu</strong> | Muestra de diseño web profesional para clínicas</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
